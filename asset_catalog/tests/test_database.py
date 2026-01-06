@@ -3,6 +3,7 @@ import pytest
 from client.database import DatabaseManager
 from client.database import DatabaseManager
 
+#DB_server
 @pytest.fixture
 def temp_db(tmp_path):
     db_file = tmp_path / "test_state.db"
